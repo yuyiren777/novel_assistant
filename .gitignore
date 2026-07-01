@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+storage/
+static/relation-*.svg
+uvicorn.*.log
+
+.venv/
+venv/
+*.log
